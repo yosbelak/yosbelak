@@ -1,19 +1,20 @@
 <p align="center">
-  <img src="./assets/banner.svg" alt="yosbelak — Local-first AI image &amp; video studios" width="100%" />
+  <img src="./assets/banner.svg" alt="yosbelak — Local-first diffusion chambers &amp; nocturnal GPU contraptions" width="100%" />
 </p>
 
 <table>
   <tr>
-    <td width="190" align="center" valign="middle">
-      <img src="./assets/avatar.jpg" alt="yosbelak" width="168" />
+    <td width="196" align="center" valign="middle">
+      <img src="./assets/avatar.jpg" alt="yosbelak" width="174" />
     </td>
     <td valign="middle">
-      <h3>About</h3>
+      <h3>Specimen Notes</h3>
       <p>
-        I build <b>local-first creative studios and GPU utilities</b> for running modern image and video diffusion models cleanly on a single <b>24 GB consumer GPU (RTX 3090)</b> — replacing sprawling node graphs with calm, keyboard-first interfaces that run as ComfyUI custom nodes, native desktop apps, and mobile PWAs.
+        I build <b>local-first creative studios and nocturnal GPU utilities</b> for running modern image and video diffusion models inside a single <b>24 GB consumer GPU (RTX 3090)</b> — quietly dismantling sprawling node graphs in favor of calm, keyboard-first interfaces that run as ComfyUI custom nodes, native desktop apps, and mobile PWAs.
       </p>
       <p>
-        <sub><b>Focus:</b> Krea 2 · MiniMax H3 · Kandinsky SR 2.0 / 6.0 VSR · LoRA training pipelines · Rust &amp; TypeScript tooling</sub>
+        <sub><i>Everything runs locally. The goldfish are not connected to the cloud. The frog supervises.</i></sub><br/>
+        <sub><b>Habitat:</b> Krea 2 · MiniMax H3 · Kandinsky SR 2.0 / 6.0 VSR · LoRA training pipelines · Rust &amp; TypeScript</sub>
       </p>
     </td>
   </tr>
@@ -21,7 +22,7 @@
 
 ---
 
-### Featured Studios
+### Featured Chambers
 
 <table>
   <tr>
@@ -50,16 +51,16 @@
 
 ---
 
-### More Public Repositories
+### Other Public Artifacts
 
-| Project | Description |
+| Artifact | Notes |
 | :--- | :--- |
 | [**ai-toolkit**](https://github.com/yosbelak/ai-toolkit) | Training toolkit for finetuning diffusion models &amp; LoRAs locally |
 | [**lora-cull-site**](https://github.com/yosbelak/lora-cull-site) | Landing page for LoRA Cull — curating exact-count LoRA training datasets with CLIP + aesthetic scoring |
 
 ---
 
-### Tech Stack
+### Apparatus
 
 <p align="center">
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
@@ -72,5 +73,5 @@
 </p>
 
 <p align="center">
-  <sub>Built for local GPUs · No node graphs · No cloud lock-in</sub>
+  <sub>Built for local GPUs · No node graphs · No cloud lock-in · Please do not tap the glass</sub>
 </p>
