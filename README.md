@@ -2,23 +2,12 @@
   <img src="./assets/banner.svg" alt="yosbelak — Local-first diffusion chambers &amp; nocturnal GPU contraptions" width="100%" />
 </p>
 
-<table>
-  <tr>
-    <td width="196" align="center" valign="middle">
-      <img src="./assets/avatar.jpg" alt="yosbelak" width="174" />
-    </td>
-    <td valign="middle">
-      <h3>Specimen Notes</h3>
-      <p>
-        I build <b>local-first creative studios and nocturnal GPU utilities</b> for running modern image and video diffusion models inside a single <b>24 GB consumer GPU (RTX 3090)</b> — quietly dismantling sprawling node graphs in favor of calm, keyboard-first interfaces that run as ComfyUI custom nodes, native desktop apps, and mobile PWAs.
-      </p>
-      <p>
-        <sub><i>Everything runs locally. The goldfish are not connected to the cloud. The frog supervises.</i></sub><br/>
-        <sub><b>Habitat:</b> Krea 2 · MiniMax H3 · Kandinsky SR 2.0 / 6.0 VSR · LoRA training pipelines · Rust &amp; TypeScript</sub>
-      </p>
-    </td>
-  </tr>
-</table>
+### Specimen Notes
+
+I build **local-first creative studios and nocturnal GPU utilities** for running modern image and video diffusion models inside a single **24 GB consumer GPU (RTX 3090)** — quietly dismantling sprawling node graphs in favor of calm, keyboard-first interfaces that run as ComfyUI custom nodes, native desktop apps, and mobile PWAs.
+
+<sub><i>Everything runs locally. The goldfish are not connected to the cloud. The frog supervises.</i></sub><br/>
+<sub><b>Habitat:</b> Krea 2 · MiniMax H3 · Kandinsky SR 2.0 / 6.0 VSR · LoRA training pipelines · Rust &amp; TypeScript</sub>
 
 ---
 
