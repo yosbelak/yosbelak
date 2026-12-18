@@ -1,16 +1,23 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b26,50:6c5ce7,100:ffb547&height=175&section=header&text=yosbelak&fontSize=54&fontColor=ffffff&fontAlignY=38&desc=Local-first%20AI%20image%20%26%20video%20studios%20for%20ComfyUI&descAlignY=62&descSize=16&animation=fadeIn" alt="yosbelak" />
+  <img src="./assets/banner.svg" alt="yosbelak — Local-first AI image &amp; video studios" width="100%" />
 </p>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&pause=1400&color=A78BFA&center=true&vCenter=true&width=680&lines=Prompt-first+image+%26+video+studios+for+ComfyUI;Krea+2+%C2%B7+MiniMax+H3+%C2%B7+Kandinsky+SR+2.0+on+24+GB+VRAM;No+node+graphs.+Built+with+React%2C+TypeScript+%26+Rust." alt="Typing intro" />
-</p>
-
----
-
-### About
-
-I build **local-first creative studios and GPU utilities** for running modern image and video diffusion models cleanly on a single **24 GB consumer GPU (RTX 3090)** — replacing sprawling node graphs with calm, keyboard-first interfaces that run as ComfyUI custom nodes, native desktop apps, and mobile PWAs.
+<table>
+  <tr>
+    <td width="190" align="center" valign="middle">
+      <img src="./assets/avatar.png" alt="yosbelak" width="168" />
+    </td>
+    <td valign="middle">
+      <h3>About</h3>
+      <p>
+        I build <b>local-first creative studios and GPU utilities</b> for running modern image and video diffusion models cleanly on a single <b>24 GB consumer GPU (RTX 3090)</b> — replacing sprawling node graphs with calm, keyboard-first interfaces that run as ComfyUI custom nodes, native desktop apps, and mobile PWAs.
+      </p>
+      <p>
+        <sub><b>Focus:</b> Krea 2 · MiniMax H3 · Kandinsky SR 2.0 / 6.0 VSR · LoRA training pipelines · Rust &amp; TypeScript tooling</sub>
+      </p>
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -43,6 +50,15 @@ I build **local-first creative studios and GPU utilities** for running modern im
 
 ---
 
+### More Public Repositories
+
+| Project | Description |
+| :--- | :--- |
+| [**ai-toolkit**](https://github.com/yosbelak/ai-toolkit) | Training toolkit for finetuning diffusion models &amp; LoRAs locally |
+| [**lora-cull-site**](https://github.com/yosbelak/lora-cull-site) | Landing page for LoRA Cull — curating exact-count LoRA training datasets with CLIP + aesthetic scoring |
+
+---
+
 ### Tech Stack
 
 <p align="center">
@@ -55,15 +71,6 @@ I build **local-first creative studios and GPU utilities** for running modern im
   <img src="https://img.shields.io/badge/NVIDIA_RTX_3090-76B900?style=for-the-badge&logo=nvidia&logoColor=white" alt="NVIDIA RTX 3090" />
 </p>
 
----
-
-### GitHub Overview
-
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=yosbelak&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yosbelak&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Top languages" />
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ffb547,50:6c5ce7,100:1a1b26&height=95&section=footer" alt="" />
+  <sub>Built for local GPUs · No node graphs · No cloud lock-in</sub>
 </p>
