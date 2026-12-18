@@ -5,7 +5,7 @@
 <table>
   <tr>
     <td width="190" align="center" valign="middle">
-      <img src="./assets/avatar.png" alt="yosbelak" width="168" />
+      <img src="./assets/avatar.jpg" alt="yosbelak" width="168" />
     </td>
     <td valign="middle">
       <h3>About</h3>
