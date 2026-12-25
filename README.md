@@ -45,7 +45,6 @@ I build **local-first creative studios and nocturnal GPU utilities** for running
 | Artifact | Notes |
 | :--- | :--- |
 | [**ai-toolkit**](https://github.com/yosbelak/ai-toolkit) | Training toolkit for finetuning diffusion models &amp; LoRAs locally |
-| [**lora-cull-site**](https://github.com/yosbelak/lora-cull-site) | Landing page for LoRA Cull — curating exact-count LoRA training datasets with CLIP + aesthetic scoring |
 
 ---
 
